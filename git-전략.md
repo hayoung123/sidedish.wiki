@@ -12,3 +12,4 @@
 - [Test]: 테스트 코드를 추가, 수정 삭제함
 - [Chore]: 그외 기타
 - [Wip]: Working In Progress
+- [Init]: 시작
